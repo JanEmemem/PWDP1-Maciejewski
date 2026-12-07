@@ -5,11 +5,19 @@ using namespace std;
 int suma(int tab[], int size)
 {
     int sum = 0;
-    for(int i = 1; i <= size; i++) {
-        sum += tab[i - 1];
+    for(int i = 0; i < size; i++) {
+        sum += tab[i];
     }
 
     return sum;
+}
+
+void print(int tab[], int size) {
+    for(int i = 0; i < size; i++) {
+        cout << tab[i] << " ";
+    }
+
+    cout << endl;
 }
 
 void inverse(int tab[], int size) {
@@ -38,6 +46,8 @@ int main()
     cout << suma(a, 4) << "\n";   // 1
     cout << suma(a, 2) << "\n";   // 3
     cout << suma(a, 0) << "\n";   // 0
+
+    print(a, 3);
 
     int b[] = {1, 2, 3}; // {3, 2, 1}
     inverse(b, 3);
